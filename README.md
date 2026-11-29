@@ -4,7 +4,6 @@ A helper for assembling a jigsaw puzzle, one piece at a time. You can turn the h
 
 **Current status: planning; learning Python.** There is no program to run yet. This repository holds the goal, a photo of how the puzzle is sorted, and a roadmap you can follow one small test at a time. The real coding plan will be designed later once the first chapters of the book feel comfortable.
 
-You are learning Python with Al Sweigart's *[Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)*. You have the paper book, and the author publishes the same book free on that site. Chapter numbers change between editions. [ROADMAP.md](ROADMAP.md) lists each topic by name and gives the numbers for the 2nd and 3rd editions.
 
 ## The goal
 
